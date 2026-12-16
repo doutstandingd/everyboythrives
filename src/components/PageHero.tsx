@@ -6,7 +6,7 @@ interface PageHeroProps {
   imageAlt: string
 }
 
-function PageHero({ eyebrow, title, subtitle, image, imageAlt }: PageHeroProps) {
+function PageHero({ eyebrow, title, subtitle, image, imageAlt }: Readonly<PageHeroProps>) {
   return (
     <section className="page-hero">
       <div className="page-hero-text">

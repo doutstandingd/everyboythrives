@@ -1,9 +1,17 @@
 
-export const CONTACT_EMAIL = 'info@everyboythrives.org'
+export const CONTACT_EMAIL = 'everyboythrives@gmail.com'
 export const SOCIAL_HANDLE = '@everyboythrives'
 
-export const FACEBOOK_URL = 'https://www.facebook.com/everyboythrives'
-export const INSTAGRAM_URL = 'https://www.instagram.com/everyboythrives'
+export const SOCIAL_LINKS = [
+  {
+    name: 'Facebook',
+    icon: 'facebook',
+    url: 'https://www.facebook.com/people/Every-Boy-Thrives/61597649820711/',
+  },
+  { name: 'Instagram', icon: 'instagram', url: 'https://www.instagram.com/everyboythrives' },
+  { name: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/company/every-boy-thrives' },
+  { name: 'YouTube', icon: 'youtube', url: 'https://www.youtube.com/@EveryBoyThrives' },
+] as const
 
 export const ENROLL_FORM_URL = 'https://forms.gle/REPLACE_WITH_YOUR_FORM'
 export const MENTOR_FORM_URL = 'https://forms.gle/REPLACE_WITH_YOUR_FORM'

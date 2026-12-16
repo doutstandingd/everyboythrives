@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
-import Icon from './Icon'
-import { CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL } from '../data/content'
+import SocialLinks from './SocialLinks'
+import { CONTACT_EMAIL } from '../data/content'
 
 function Footer() {
   const year = new Date().getFullYear()
@@ -38,26 +38,7 @@ function Footer() {
 
         <div className="footer-contact">
           Email: &nbsp; <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-          <div className="social-links">
-            <a
-              href={FACEBOOK_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Every Boy Thrives on Facebook"
-              className="social-link"
-            >
-              <Icon name="facebook" className="social-icon" />
-            </a>
-            <a
-              href={INSTAGRAM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Every Boy Thrives on Instagram"
-              className="social-link"
-            >
-              <Icon name="instagram" className="social-icon" />
-            </a>
-          </div>
+          <SocialLinks />
         </div>
       </div>
       <div className="footer-bottom">

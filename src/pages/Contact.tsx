@@ -1,7 +1,7 @@
 import PageHero from '../components/PageHero'
-import Icon from '../components/Icon'
+import SocialLinks from '../components/SocialLinks'
 import contactHero from '../assets/stock/contact-hero.jpg'
-import { CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL } from '../data/content'
+import { CONTACT_EMAIL } from '../data/content'
 
 function Contact() {
   return (
@@ -25,26 +25,7 @@ function Contact() {
 
           <div className="contact-item">
             <h3>Follow Us</h3>
-            <div className="social-links">
-              <a
-                href={FACEBOOK_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Every Boy Thrives on Facebook"
-                className="social-link"
-              >
-                <Icon name="facebook" className="social-icon" />
-              </a>
-              <a
-                href={INSTAGRAM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Every Boy Thrives on Instagram"
-                className="social-link"
-              >
-                <Icon name="instagram" className="social-icon" />
-              </a>
-            </div>
+            <SocialLinks />
           </div>
 
           <div className="contact-item">
