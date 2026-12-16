@@ -18,9 +18,6 @@ function Contact() {
           <div className="contact-item">
             <h3>Email</h3>
             <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-            <p className="section-note">
-              Please use this address until our domain email addresses are set up.
-            </p>
           </div>
 
           <div className="contact-item">
