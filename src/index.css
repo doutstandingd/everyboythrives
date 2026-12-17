@@ -149,6 +149,72 @@ p {
 
 /* ---------- Header ---------- */
 
+.top-bar {
+  background: var(--navy-900);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.85rem;
+}
+
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.top-bar-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.top-bar-email strong {
+  color: var(--gold-light);
+  overflow-wrap: anywhere;
+}
+
+.top-bar-email:hover strong {
+  color: var(--white);
+}
+
+.top-bar-icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  color: var(--gold-light);
+}
+
+.top-bar .social-links {
+  margin-top: 0;
+  gap: 8px;
+}
+
+.top-bar .social-link {
+  width: 28px;
+  height: 28px;
+}
+
+.top-bar .social-icon {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 560px) {
+  .top-bar-label {
+    display: none;
+  }
+
+  .top-bar-inner {
+    padding: 6px 16px;
+  }
+}
+
 .site-header {
   background: var(--navy-950);
   position: sticky;
@@ -397,7 +463,7 @@ p {
   margin: 0 auto;
   padding: 48px 24px 32px;
   display: grid;
-  grid-template-columns: 1fr 2.2fr 1fr;
+  grid-template-columns: 1fr 2.2fr;
   gap: 32px;
 }
 
@@ -445,18 +511,6 @@ p {
   color: var(--gold-light);
 }
 
-.footer-contact {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 0.92rem;
-}
-
-.footer-contact a {
-  color: var(--gold-light);
-  text-decoration: none;
-}
-
 .social-links {
   display: flex;
   gap: 12px;
@@ -486,7 +540,7 @@ p {
 }
 
 .contact-item .social-link {
-  background: var(--navy-50, rgba(11, 31, 59, 0.08));
+  background: color-mix(in srgb, var(--navy-900) 8%, transparent);
   color: var(--navy-800);
 }
 
@@ -591,11 +645,12 @@ p {
   overflow: hidden;
 }
 
-.hero-video img,
 .hero-video video {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center 40%;
+  background-color: #000;
 }
 
 .hero-content {
@@ -653,7 +708,7 @@ p {
   width: 100%;
   height: 480px;
   object-fit: cover;
-  object-position: top center;
+  object-position: center 24%;
 }
 
 @media (max-width: 860px) {
@@ -710,13 +765,13 @@ p {
   font-size: 1.05rem;
 }
 
-.page-hero-video img {
+.page-hero-image img {
   border-radius: 8px;
   box-shadow: var(--shadow);
   width: 100%;
   height: 340px;
   object-fit: cover;
-  object-position: top center;
+  object-position: center 29%;
 }
 
 @media (max-width: 860px) {
@@ -724,8 +779,9 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .page-hero-video img {
-    height: 260px;
+  .page-hero-image img {
+    height: 340px;
+    object-position: center 25%;
   }
 }
 
@@ -752,6 +808,7 @@ p {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 30%;
   margin: 0 auto 16px;
   border: 3px solid var(--gold);
 }
@@ -1646,7 +1703,7 @@ p {
 .contact-item a {
   color: var(--navy-800);
   font-weight: 600;
-  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 760px) {
@@ -2289,56 +2346,20 @@ p {
   margin: 0;
   padding: 0 0 20px;
 }
-/* Home hero media — framed at 40% from top */
-.hero-video img,
-.hero-video video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 40%;
-}
 
-.hero-video video {
-  background-color: #000;
-  object-fit: contain;
-}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 
-/* Split sections (image + text side by side) */
-.split-image img {
-  border-radius: 8px;
-  box-shadow: var(--shadow);
-  width: 100%;
-  height: 480px;
-  object-fit: cover;
-  object-position: center 24%;
-}
-
-/* Interior page hero photos */
-.page-hero-video img {
-  border-radius: 8px;
-  box-shadow: var(--shadow);
-  width: 100%;
-  height: 340px;
-  object-fit: cover;
-  object-position: center 29%;
-}
-
-/* Board member round photos */
-.board-photo {
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center 30%;
-  margin: 0 auto 16px;
-  border: 3px solid var(--gold);
-}
-
-/* Mobile overrides so crops still look right on phones */
-@media (max-width: 860px) {
-  .split-image img { height: 320px; }
-  .page-hero-video img { height: 260px; }
-}
-@media (max-width: 860px) {
-  .page-hero-video img { height: 340px; object-position: center 25%; }
+  .btn:hover,
+  .core-area-card:hover,
+  .link-card:hover {
+    transform: none;
+  }
 }

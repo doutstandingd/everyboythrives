@@ -1,6 +1,4 @@
 import { Link } from 'react-router-dom'
-import SocialLinks from './SocialLinks'
-import { CONTACT_EMAIL } from '../data/content'
 
 function Footer() {
   const year = new Date().getFullYear()
@@ -34,11 +32,6 @@ function Footer() {
             <Link to="/get-involved/volunteer">Volunteer</Link>
             <Link to="/get-involved/partner">Partner With Us</Link>
           </nav>
-        </div>
-
-        <div className="footer-contact">
-          Email: &nbsp; <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-          <SocialLinks />
         </div>
       </div>
       <div className="footer-bottom">
