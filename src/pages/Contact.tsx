@@ -27,7 +27,7 @@ function Contact() {
 
           <div className="contact-item">
             <h3>Our Motto</h3>
-            <p>Building Leaders. Creating Legacy.</p>
+            <p>Building Confidence. Creating Legends.</p>
           </div>
         </div>
       </section>

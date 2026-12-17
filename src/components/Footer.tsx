@@ -8,7 +8,7 @@ function Footer() {
       <div className="site-footer-inner">
         <div className="footer-brand">
           <span className="footer-title">Every Boy Thrives</span>
-          <p className="footer-motto">Building Leaders. Creating Legacy.</p>
+          <p className="footer-motto">Building Confidence. Creating Legends.</p>
         </div>
 
         <div className="footer-columns">

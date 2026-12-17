@@ -75,7 +75,7 @@ function About() {
           Potential is everywhere, but opportunity is not. Every Boy Thrives closes that gap
           &mdash; one student, one mentor, one relationship at a time.
         </p>
-        <p className="motto-line">Our Motto: Building Leaders. Creating Legacy.</p>
+        <p className="motto-line">Our Motto: Building Confidence. Creating Legends.</p>
       </section>
 
       {boardMembers.length > 0 && (

@@ -26,7 +26,7 @@ function Home() {
         </div>
         <div className="hero-content">
           <span className="eyebrow">Every Boy Thrives</span>
-          <h1>Building Leaders. Creating Legacy.</h1>
+          <h1>Building Confidence. Creating Legends.</h1>
           <p>
             Empowering young people in grades 5&ndash;12 through mentorship, leadership
             development, life skills, and meaningful community connections.
@@ -197,7 +197,7 @@ function Home() {
           <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
           <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
         </div>
-        <p className="cta-motto">Building Leaders. Creating Legacy.</p>
+        <p className="cta-motto">Building Confidence. Creating Legends.</p>
       </section>
     </>
   )
