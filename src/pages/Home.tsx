@@ -15,20 +15,19 @@ function Home() {
     <>
       <section className="hero hero-video">
         <div className="hero-video">
-          <video
-            src="https://legacy-allstars-media.colemanarionne2.workers.dev/Properties/videos/VID_20261125_172048.mp4"
-            controls
-            autoPlay
-            muted
-            playsInline
-            preload="metadata"
+          <iframe
+            src="https://www.youtube.com/embed/IlRtGLlI2Wk?autoplay=1&mute=1&playsinline=1&rel=0"
+            title="Every Boy Thrives"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
         <div className="hero-content">
           <span className="eyebrow">Every Boy Thrives</span>
           <h1>Building Confidence. Creating Legends.</h1>
           <p>
-            Empowering young people in grades 5&ndash;12 through mentorship, leadership
+            Empowering young males in grades 9&ndash;12 through mentorship, leadership
             development, life skills, and meaningful community connections.
           </p>
           <div className="hero-actions">
@@ -54,7 +53,7 @@ function Home() {
           <span className="eyebrow">Why Every Boy Thrives?</span>
           <h2>Every Young Person Deserves Someone in Their Corner.</h2>
           <p>
-            Every Boy Thrives connects young people with positive role models, meaningful
+            Every Boy Thrives connects young boys with positive role models, meaningful
             experiences, and practical tools that help them navigate school, relationships,
             career decisions, and life.
           </p>
@@ -85,7 +84,7 @@ function Home() {
       <section className="section">
         <div className="pathways">
           <div className="pathway pathway-families">
-            <span className="eyebrow">For Young People &amp; Families</span>
+            <span className="eyebrow">For Young Boys &amp; Families</span>
             <h2>Your Future Deserves a Strong Team.</h2>
             <p>
               Every Boy Thrives gives students access to mentors, leadership experiences,

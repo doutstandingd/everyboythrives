@@ -18,7 +18,7 @@ function ParentInformation() {
       <section className="section section-narrow">
         <h2>What Your Student Gains</h2>
         <p>
-          Every Boy Thrives connects young people in grades 5&ndash;12 with positive role
+          Every Boy Thrives connects young boys in grades 9&ndash;12 with positive role
           models, meaningful experiences, and practical tools that help them navigate
           school, relationships, career decisions, and life. Every part of the program is
           built around four pillars:

@@ -48,7 +48,7 @@ export interface Pillar {
 export const pillars: Pillar[] = [
   { title: 'Mentorship', description: 'Positive relationships with caring adults.', icon: 'mentorship' },
   { title: 'Leadership', description: 'Building confidence, character, and decision-making skills.', icon: 'leadership' },
-  { title: 'Life Skills', description: 'Preparing young people for real-world independence and success.', icon: 'lifeskills' },
+  { title: 'Life Skills', description: 'Preparing young males for real-world independence and success.', icon: 'lifeskills' },
   { title: 'Community', description: 'Service, connection, and opportunities beyond the classroom.', icon: 'community' },
 ]
 
@@ -177,7 +177,7 @@ export interface FAQ {
 export const faqs: FAQ[] = [
   {
     question: 'Who is Every Boy Thrives for?',
-    answer: 'Every Boy Thrives serves young men in grades 5 through 12 who want positive role models, leadership experiences, and practical tools for school, relationships, and life.',
+    answer: 'Every Boy Thrives serves young men in grades 9 through 12 who want positive role models, leadership experiences, and practical tools for school, relationships, and life.',
   },
   {
     question: 'What happens after I enroll my child?',

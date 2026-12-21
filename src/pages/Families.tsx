@@ -16,7 +16,7 @@ function Families() {
       <PageHero
         eyebrow="For Families"
         title="Your Future Deserves a Strong Team."
-        subtitle="Every Boy Thrives gives students in grades 5–12 access to mentors, leadership experiences, life-skills development, career exposure, and a community committed to helping them grow."
+        subtitle="Every Boy Thrives gives students in grades 9–12 access to mentors, leadership experiences, life-skills development, career exposure, and a community committed to helping them grow."
         image={campus}
         imageAlt="Every Boy Thrives students walking up the steps to a program building"
       />
