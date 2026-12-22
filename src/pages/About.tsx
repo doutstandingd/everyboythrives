@@ -16,9 +16,11 @@ function About() {
       <section className="section section-narrow">
         <h2>Who We Are</h2>
         <p>
-          Every Boy Thrives is a nonprofit organization dedicated to empower, educate, 
-          and equip young boys—especially from underserved communities—to thrive academically, 
-          emotionally, and socially through mentorship and leadership development.
+          Every Boy Thrives is a leadership and mentorship non-profit 
+          seeking to empower young boys in grades 9 through 12. 
+          The program focuses on providing these students with the tools, 
+          guidance, and support necessary to excel in their personal and 
+          academic lives.
         </p>
 
         <h2>What We Do</h2>
@@ -44,19 +46,14 @@ function About() {
         <div className="mv-block">
           <h2>Our Mission</h2>
           <p>
-            Every Boy Thrives inspires, mentors, and equips young people to confidently
-            navigate life's transitions by fostering academic achievement, personal growth,
-            leadership development, and life skills that prepare them for success in
-            education, career, and life.
+            To empower boys to rise, grow, and thrive as leaders.
           </p>
         </div>
 
         <div className="mv-block">
           <h2>Our Vision</h2>
           <p>
-            A future where every young boy has the confidence, character, and
-            opportunities to reach their full potential, lead with purpose, and create
-            lasting positive change in their communities.
+            To develop confident, passionate, and purpose-driven young men.
           </p>
         </div>
       </section>
@@ -65,13 +62,15 @@ function About() {
         <span className="eyebrow">Why We Exist</span>
         <h2>Our Why</h2>
         <p>
-          Many students face real challenges as they navigate high school,
-          peer pressure, social media influences, academic expectations, and future career
-          decisions. Every Boy Thrives exists to help young boys develop the skills,
-          mindset, and character needed to thrive.
+          The absence of mentorship and emotional support for young boys 
+          can significantly impact their personal and professional growth. 
+          Without positive role models, boys may find it challenging to 
+          develop essential social skills and emotional intelligence. 
+          Addressing this issue requires communities and families to 
+          create programs fostering emotional development and mentorship.
         </p>
         <p>
-          Potential is everywhere, but opportunity is not. Every Boy Thrives closes that gap
+          Potential is everywhere, but opportunity is not. Every Boy Thrives closes the gap
           &mdash; one student, one mentor, one relationship at a time.
         </p>
         <p className="motto-line">Our Motto: {MOTTO}</p>
