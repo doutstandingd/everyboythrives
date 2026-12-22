@@ -1,6 +1,7 @@
 
 export const CONTACT_EMAIL = 'everyboythrives@gmail.com'
 export const SOCIAL_HANDLE = '@everyboythrives'
+export const MOTTO = 'Building Confidence. Creating Legends.'
 
 export const SOCIAL_LINKS = [
   {
@@ -48,7 +49,7 @@ export interface Pillar {
 export const pillars: Pillar[] = [
   { title: 'Mentorship', description: 'Positive relationships with caring adults.', icon: 'mentorship' },
   { title: 'Leadership', description: 'Building confidence, character, and decision-making skills.', icon: 'leadership' },
-  { title: 'Life Skills', description: 'Preparing young males for real-world independence and success.', icon: 'lifeskills' },
+  { title: 'Life Skills', description: 'Preparing young boys for real-world independence and success.', icon: 'lifeskills' },
   { title: 'Community', description: 'Service, connection, and opportunities beyond the classroom.', icon: 'community' },
 ]
 

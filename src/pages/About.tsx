@@ -1,6 +1,6 @@
 import PageHero from '../components/PageHero'
 import aboutHero from '../assets/stock/about-hero.jpg'
-import { boardMembers } from '../data/content'
+import { boardMembers, MOTTO } from '../data/content'
 
 function About() {
   return (
@@ -16,10 +16,9 @@ function About() {
       <section className="section section-narrow">
         <h2>Who We Are</h2>
         <p>
-          Every Boy Thrives is a nonprofit organization dedicated to empowering youth through
-          mentorship, leadership development, life skills education, and community
-          engagement. We believe every young person has the potential to achieve greatness
-          when given the guidance, support, and opportunities needed to succeed.
+          Every Boy Thrives is a nonprofit organization dedicated to empower, educate, 
+          and equip young boys—especially from underserved communities—to thrive academically, 
+          emotionally, and socially through mentorship and leadership development.
         </p>
 
         <h2>What We Do</h2>
@@ -27,7 +26,7 @@ function About() {
           Our programs are designed to help youth build confidence, strengthen character,
           develop leadership skills, and prepare for a successful future. Through
           mentorship, educational enrichment, personal development workshops, and service
-          opportunities, we equip young people with the tools they need to thrive
+          opportunities, we equip young boys with the tools they need to thrive
           academically, socially, and professionally.
         </p>
 
@@ -55,7 +54,7 @@ function About() {
         <div className="mv-block">
           <h2>Our Vision</h2>
           <p>
-            A future where every young person has the confidence, character, and
+            A future where every young boy has the confidence, character, and
             opportunities to reach their full potential, lead with purpose, and create
             lasting positive change in their communities.
           </p>
@@ -66,16 +65,16 @@ function About() {
         <span className="eyebrow">Why We Exist</span>
         <h2>Our Why</h2>
         <p>
-          Many students face real challenges as they navigate middle school, high school,
+          Many students face real challenges as they navigate high school,
           peer pressure, social media influences, academic expectations, and future career
-          decisions. Every Boy Thrives exists to help young people develop the skills,
+          decisions. Every Boy Thrives exists to help young boys develop the skills,
           mindset, and character needed to thrive.
         </p>
         <p>
           Potential is everywhere, but opportunity is not. Every Boy Thrives closes that gap
           &mdash; one student, one mentor, one relationship at a time.
         </p>
-        <p className="motto-line">Our Motto: Building Confidence. Creating Legends.</p>
+        <p className="motto-line">Our Motto: {MOTTO}</p>
       </section>
 
       {boardMembers.length > 0 && (

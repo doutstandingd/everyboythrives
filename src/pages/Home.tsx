@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
 import welcome from '../assets/stock/welcome.jpg'
 import {
+  MOTTO,
   pillars,
   experienceSteps,
   activities,
@@ -25,10 +26,10 @@ function Home() {
         </div>
         <div className="hero-content">
           <span className="eyebrow">Every Boy Thrives</span>
-          <h1>Building Confidence. Creating Legends.</h1>
+          <h1>{MOTTO}</h1>
           <p>
-            Empowering young males in grades 9&ndash;12 through mentorship, leadership
-            development, life skills, and meaningful community connections.
+            Empower, educate, and equip young boys in grades 9&ndash;12 to thrive 
+            academically, emotionally, and socially through mentorship and leadership development.
           </p>
           <div className="hero-actions">
             <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
@@ -196,7 +197,7 @@ function Home() {
           <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
           <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
         </div>
-        <p className="cta-motto">Building Confidence. Creating Legends.</p>
+        <p className="cta-motto">{MOTTO}</p>
       </section>
     </>
   )

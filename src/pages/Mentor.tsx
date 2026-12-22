@@ -19,7 +19,7 @@ function Mentor() {
         <h2>What Mentors Do</h2>
         <p>
           Mentors provide encouragement, guidance, accountability, and exposure to new
-          opportunities. You'll help a young male in grades 9&ndash;12 build the
+          opportunities. You'll help a young boy in grades 9&ndash;12 build the
           confidence, skills, and relationships they need to move toward their future.
         </p>
 

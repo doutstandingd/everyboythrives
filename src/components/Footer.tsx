@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { MOTTO } from '../data/content'
 
 function Footer() {
   const year = new Date().getFullYear()
@@ -8,7 +9,7 @@ function Footer() {
       <div className="site-footer-inner">
         <div className="footer-brand">
           <span className="footer-title">Every Boy Thrives</span>
-          <p className="footer-motto">Building Confidence. Creating Legends.</p>
+          <p className="footer-motto">{MOTTO}</p>
         </div>
 
         <div className="footer-columns">

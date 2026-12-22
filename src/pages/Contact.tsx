@@ -1,7 +1,7 @@
 import PageHero from '../components/PageHero'
 import SocialLinks from '../components/SocialLinks'
 import contactHero from '../assets/stock/contact-hero.jpg'
-import { CONTACT_EMAIL } from '../data/content'
+import { CONTACT_EMAIL, MOTTO } from '../data/content'
 
 function Contact() {
   return (
@@ -27,7 +27,7 @@ function Contact() {
 
           <div className="contact-item">
             <h3>Our Motto</h3>
-            <p>Building Confidence. Creating Legends.</p>
+            <p>{MOTTO}</p>
           </div>
         </div>
       </section>
