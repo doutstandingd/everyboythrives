@@ -1,7 +1,7 @@
 
 export const CONTACT_EMAIL = 'everyboythrives@gmail.com'
 export const SOCIAL_HANDLE = '@everyboythrives'
-export const MOTTO = 'Building Confidence. Creating Legends.'
+export const MOTTO = 'Blazing Trails. Creating Legends.'
 
 export const SOCIAL_LINKS = [
   {
