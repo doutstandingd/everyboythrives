@@ -88,7 +88,7 @@ function Programs() {
             learning, leadership development, life skills, and experiences designed to help
             them grow with confidence and purpose.
           </p>
-          <p className="experience-audience">Ages 10–18 <span aria-hidden="true">|</span> Snellville &amp; Gwinnett County</p>
+          <p className="experience-audience">Grades 9-12<span aria-hidden="true">|</span> Snellville &amp; Gwinnett County</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href={ENROLL_FORM_URL} target="_blank" rel="noopener noreferrer">
               Register Your Student
@@ -202,7 +202,7 @@ function Programs() {
             <span className="eyebrow">A place for every young person</span>
             <h2>Who Is Every Boy Thrives For?</h2>
             <h3>Who Can Participate?</h3>
-            <p className="audience-age">Youth Ages 10–18</p>
+            <p className="audience-age">Grades 9-12</p>
             <p>Every Boy Thrives is designed for young people who are:</p>
             <ul className="audience-list">
               {youthInterests.map((interest) => <li key={interest}>{interest}</li>)}
