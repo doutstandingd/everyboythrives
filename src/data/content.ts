@@ -13,10 +13,10 @@ export const SOCIAL_LINKS = [
   { name: 'YouTube', icon: 'youtube', url: 'https://www.youtube.com/@EveryBoyThrives' },
 ] as const
 
-export const ENROLL_FORM_URL = 'https://forms.gle/REPLACE_WITH_YOUR_FORM'
-export const MENTOR_FORM_URL = 'https://forms.gle/REPLACE_WITH_YOUR_FORM'
-export const VOLUNTEER_FORM_URL = 'https://forms.gle/REPLACE_WITH_YOUR_FORM'
-export const DONATE_URL = 'https://REPLACE-WITH-YOUR-DONATION-LINK.example'
+export const ENROLL_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfXoJZIZKVbnIM5cv18KoksBa-0yBnL5Bx0JjBoQzQOeEaUcg/viewform'
+export const MENTOR_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfXoJZIZKVbnIM5cv18KoksBa-0yBnL5Bx0JjBoQzQOeEaUcg/viewform'
+export const VOLUNTEER_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfXoJZIZKVbnIM5cv18KoksBa-0yBnL5Bx0JjBoQzQOeEaUcg/viewform'
+export const DONATE_URL = 'https://www.zeffy.com/en-US/donation-form/donate-to-thriving-young-boys'
 
 export const REGISTRATION_FEE_NOTE =
   'Registration details, including any program fee, are included in the registration form.'
