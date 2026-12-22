@@ -1,3 +1,7 @@
+import demiahHeadshot from '../assets/board/Demiah-headshot.jpg'
+import delvinHeadshot from '../assets/board/Delvin-headshot.jpg'
+import jamonHeadshot from '../assets/board/Jamon-headshot.jpg'
+import timHeadshot from '../assets/board/Tim-headshot.jpg'
 
 export const CONTACT_EMAIL = 'everyboythrives@gmail.com'
 export const SOCIAL_HANDLE = '@everyboythrives'
@@ -38,7 +42,12 @@ export interface BoardMember {
   photo: string
 }
 
-export const boardMembers: BoardMember[] = []
+export const boardMembers: BoardMember[] = [
+  { name: 'Demiah Hawkins', role: 'Chair', photo: demiahHeadshot },
+  { name: 'Delvin Dennis', role: 'Vice Chair', photo: delvinHeadshot },
+  { name: 'Tim Bazile', role: 'Secretary', photo: timHeadshot },
+  { name: 'Jamon Paschall', role: 'Treasurer', photo: jamonHeadshot },
+]
 
 export interface Pillar {
   title: string
