@@ -1,16 +1,19 @@
 :root {
-  --navy-950: #0e1730;
-  --navy-900: #142347;
-  --navy-800: #1b2a4a;
-  --navy-700: #24365e;
-  --gold: #c9a227;
-  --gold-light: #e0bf5c;
-  --cream: #f7f5ef;
+  --navy-950: #1f140d;
+  --navy-900: #2e1d12;
+  --navy-800: #3e2916;
+  --navy-700: #573a22;
+  --gold: #d9701f;
+  --gold-light: #f0944a;
+  --cream: #f8f3e8;
   --white: #ffffff;
-  --text: #2b2b2f;
-  --text-muted: #5a5a63;
-  --border: #e3e1da;
-  --shadow: 0 10px 30px -12px rgba(20, 35, 71, 0.25);
+  --text: #2b2118;
+  --text-muted: #6a5a4b;
+  --border: #e6dcc9;
+  --green-700: #3f5f2e;
+  --green-500: #6b8f3f;
+  --green-100: #e6eedb;
+  --shadow: 0 10px 30px -12px rgba(46, 29, 18, 0.25);
 
   --sans: 'Segoe UI', system-ui, Roboto, Helvetica, Arial, sans-serif;
   --serif: Georgia, 'Times New Roman', serif;
@@ -1078,8 +1081,8 @@ p {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(14, 23, 48, 0.32), transparent 38%),
-    linear-gradient(0deg, rgba(14, 23, 48, 0.5), transparent 34%);
+  background: linear-gradient(90deg, rgba(31, 20, 13, 0.32), transparent 38%),
+    linear-gradient(0deg, rgba(31, 20, 13, 0.5), transparent 34%);
 }
 
 .experience-hero-video img {
@@ -1135,14 +1138,14 @@ p {
 
 .core-area-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 18px 34px -16px rgba(20, 35, 71, 0.38);
+  box-shadow: 0 18px 34px -16px rgba(46, 29, 18, 0.38);
 }
 
 .core-area-number {
   position: absolute;
   right: 18px;
   top: 14px;
-  color: #eeece4;
+  color: #f1e9da;
   font-family: var(--serif);
   font-size: 2rem;
   font-weight: 700;
@@ -1222,11 +1225,11 @@ p {
   background: var(--white);
   border-radius: 8px;
   border: 1px solid var(--border);
-  box-shadow: 0 8px 22px -18px rgba(20, 35, 71, 0.5);
+  box-shadow: 0 8px 22px -18px rgba(46, 29, 18, 0.5);
 }
 
 .roadmap-card .month-label {
-  color: #a77f10;
+  color: #a8530f;
 }
 
 .roadmap-card h3 {
@@ -1366,8 +1369,8 @@ p {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #e8f0ed;
-  color: #24634d;
+  background: var(--green-100);
+  color: var(--green-700);
   font-weight: 800;
 }
 
