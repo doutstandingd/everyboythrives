@@ -88,7 +88,7 @@ function Programs() {
             learning, leadership development, life skills, and experiences designed to help
             them grow with confidence and purpose.
           </p>
-          <p className="experience-audience">Grades 9-12<span aria-hidden="true">|</span> Snellville &amp; Gwinnett County</p>
+          <p className="experience-audience">Grades 9-12<span aria-hidden="true">|</span> City of South Fulton</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href={ENROLL_FORM_URL} target="_blank" rel="noopener noreferrer">
               Register Your Student
