@@ -172,11 +172,10 @@ export interface DonationLevel {
 }
 
 export const donationLevels: DonationLevel[] = [
-  { amount: '$25', impact: 'Provides program materials for a participant.' },
-  { amount: '$50', impact: 'Supports a youth leadership workshop.' },
-  { amount: '$100', impact: 'Helps fund mentoring and educational enrichment activities.' },
-  { amount: '$250', impact: 'Supports community engagement and service projects.' },
-  { amount: '$500+', impact: 'Helps expand programs and create new opportunities for youth development.' },
+  { amount: '$25-$100', impact: 'Plants seeds.' },
+  { amount: '$100-$500', impact: 'Waters Growth.' },
+  { amount: '$500-$1000', impact: 'Strengthens Roots.' },
+  { amount: '$1000+', impact: 'Thriving Development.' },
 ]
 
 export interface FAQ {
