@@ -36,7 +36,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        &copy; {year} Every Boy Thrives. A nonprofit youth development organization.
+        &copy; {year} Every Boy Thrives, Inc. A nonprofit youth development organization.
       </div>
     </footer>
   )
