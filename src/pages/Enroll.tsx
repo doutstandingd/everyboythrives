@@ -8,7 +8,7 @@ function Enroll() {
     <>
       <PageHero
         eyebrow="For Families"
-        title="Register a Student"
+        title="Register a Boy"
         subtitle="Every Boy Thrives serves young boys in grades 9–12. Enrollment starts with a short conversation."
         image={enroll}
         imageAlt="Every Boy Thrives students arriving at a program event"

@@ -29,7 +29,7 @@ export const REGISTRATION_FEE_NOTE =
 export const mailto = (subject: string) =>
   `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`
 
-export const ENROLL_MAILTO = mailto('Register a Student - Every Boy Thrives')
+export const ENROLL_MAILTO = mailto('Register a Boy - Every Boy Thrives')
 export const MENTOR_MAILTO = mailto('Become a Mentor - Every Boy Thrives')
 export const VOLUNTEER_MAILTO = mailto('Volunteer - Every Boy Thrives')
 export const PARTNER_MAILTO = mailto('Community Partnership - Every Boy Thrives')

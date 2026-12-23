@@ -32,7 +32,7 @@ function Home() {
             academically, emotionally, and socially through mentorship and leadership development.
           </p>
           <div className="hero-actions">
-            <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
+            <Link to="/families/enroll" className="btn btn-primary">Register a Boy</Link>
             <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
           </div>
           <Link to="/about" className="link-arrow link-arrow-light">Learn More About Us &rarr;</Link>
@@ -194,7 +194,7 @@ function Home() {
           believing in them.
         </p>
         <div className="hero-actions">
-          <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
+          <Link to="/families/enroll" className="btn btn-primary">Register a Boy</Link>
           <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
         </div>
         <p className="cta-motto">{MOTTO}</p>

@@ -91,7 +91,7 @@ function Programs() {
           <p className="experience-audience">Grades 9-12<span aria-hidden="true">|</span> City of South Fulton</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href={ENROLL_FORM_URL} target="_blank" rel="noopener noreferrer">
-              Register Your Student
+              Register Your Boy
             </a>
             <a className="btn btn-outline-light" href={MENTOR_FORM_URL} target="_blank" rel="noopener noreferrer">
               Become a Mentor
@@ -231,7 +231,7 @@ function Programs() {
               surrounding them with positive people and experiences.
             </p>
             <a className="btn btn-primary" href={ENROLL_FORM_URL} target="_blank" rel="noopener noreferrer">
-              Register Your Student
+              Register Your Boy
             </a>
           </div>
         </div>
@@ -247,7 +247,7 @@ function Programs() {
         <h3>Is your student ready to build their legacy?</h3>
         <div className="hero-actions">
           <a className="btn btn-primary" href={ENROLL_FORM_URL} target="_blank" rel="noopener noreferrer">
-            Register Your Student
+            Register Your Boy
           </a>
           <a className="btn btn-outline-light" href={MENTOR_FORM_URL} target="_blank" rel="noopener noreferrer">
             Become a Mentor

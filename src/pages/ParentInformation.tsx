@@ -61,7 +61,7 @@ function ParentInformation() {
       <section className="section cta-band">
         <h2>Ready to Take the Next Step?</h2>
         <div className="hero-actions">
-          <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
+          <Link to="/families/enroll" className="btn btn-primary">Register a Boy</Link>
           <Link to="/families/faqs" className="btn btn-outline-light">Read the FAQs</Link>
         </div>
       </section>
