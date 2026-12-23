@@ -155,7 +155,7 @@ function Home() {
 
       <section className="section impact">
         <div className="section-header">
-          <span className="eyebrow">2026 Inaugural Program Year</span>
+          <span className="eyebrow">2027 Inaugural Program Year</span>
           <h2>Our Legacy Is Just Beginning.</h2>
         </div>
         <div className="impact-grid">
