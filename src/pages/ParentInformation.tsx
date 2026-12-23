@@ -36,7 +36,7 @@ function ParentInformation() {
         </ul>
 
         <h2>Activities &amp; Experiences</h2>
-        <p>Beyond one-on-one mentoring, students take part in experiences such as:</p>
+        <p>Beyond one-on-one mentoring, boys take part in experiences such as:</p>
         <ul className="activity-grid activity-grid-compact">
           {activities.map((activity) => (
             <li className="activity" key={activity}>{activity}</li>

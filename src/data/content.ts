@@ -68,7 +68,7 @@ export interface Step {
 }
 
 export const experienceSteps: Step[] = [
-  { title: 'Join', description: 'Students and families complete a short interest and enrollment process.' },
+  { title: 'Join', description: 'Boys and families complete a short interest and enrollment process.' },
   { title: 'Connect', description: 'The boys participate in orientation and are connected with mentors, programs, and experiences fitting their interests and goals.' },
   { title: 'Grow', description: 'Mentors provide encouragement, guidance, accountability, and exposure to new opportunities.' },
   { title: 'Build Legacy', description: 'The boys develop the confidence, skills, and relationships needed to move toward their future.' },
@@ -197,8 +197,8 @@ export const faqs: FAQ[] = [
     answer: 'Every mentor completes background screening, training, program expectations, communication guidelines, and youth-safety standards before being approved to serve.',
   },
   {
-    question: 'What kinds of activities do students participate in?',
-    answer: 'Beyond one-on-one mentoring, students take part in leadership workshops, college tours, career exploration, financial literacy, community service, entrepreneurship, technology, sports and recreation, and cultural experiences.',
+    question: 'What kinds of activities do boys participate?',
+    answer: 'Beyond one-on-one mentoring, the boys take part in leadership workshops, college tours, career exploration, financial literacy, community service, entrepreneurship, technology, sports and recreation, and cultural experiences.',
   },
   {
     question: 'How do I get in touch with questions?',

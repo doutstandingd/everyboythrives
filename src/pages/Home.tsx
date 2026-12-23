@@ -88,7 +88,7 @@ function Home() {
             <span className="eyebrow">For Young Boys &amp; Families</span>
             <h2>Your Future Deserves a Strong Team.</h2>
             <p>
-              Every Boy Thrives gives students access to mentors, leadership experiences,
+              Every Boy Thrives gives boys access to mentors, leadership experiences,
               life-skills development, career exposure, and a community committed to helping
               them grow.
             </p>
@@ -118,7 +118,7 @@ function Home() {
           ))}
         </ul>
         <div className="student-gains">
-          <h2>What Students Gain</h2>
+          <h2>What Boys Gain</h2>
           <ul className="activity-grid activity-grid-six">
             <li className="activity">Connect with Positive Role Models</li>
             <li className="activity">Create Meaningful Friendships</li>

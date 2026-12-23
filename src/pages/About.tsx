@@ -18,7 +18,7 @@ function About() {
         <p>
           Every Boy Thrives is a leadership and mentorship non-profit 
           seeking to empower young boys in grades 9 through 12. 
-          The program focuses on providing these students with the tools, 
+          The program focuses on providing these boys with the tools,
           guidance, and support necessary to excel in their personal and 
           academic lives.
         </p>

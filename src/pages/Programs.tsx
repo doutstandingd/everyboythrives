@@ -20,7 +20,7 @@ const coreAreas = [
     icon: '🧠',
     title: 'Life Skills',
     description:
-      'Preparing students for the real world through practical conversations and hands-on activities.',
+      'Preparing boys for the real world through practical conversations and hands-on activities.',
   },
   {
     icon: '🤝',
@@ -47,7 +47,7 @@ const sessionSteps = [
   ['Learn', 'Interactive discussions around real-life topics.'],
   ['Participate', 'Games, challenges, scenarios and hands-on activities.'],
   ['Mentor', 'Small-group conversations with mentors.'],
-  ['Reflect', 'Students identify what they learned and how they can apply it.'],
+  ['Reflect', 'Boys identify what they learned and how they can apply it.'],
 ]
 
 const studentGains = [
@@ -172,7 +172,7 @@ function Programs() {
           <span className="eyebrow">Small Group Mentorship</span>
           <h2>Small Groups. Real Conversations. Lasting Connections.</h2>
           <p>
-            Students have opportunities to connect in small groups where they can ask questions,
+            Boys have opportunities to connect in small groups where they can ask questions,
             share ideas, learn from their peers, and receive encouragement from mentors.
           </p>
           <a className="link-arrow" href={MENTOR_FORM_URL} target="_blank" rel="noopener noreferrer">
@@ -185,7 +185,7 @@ function Programs() {
         <div className="gains-heading">
           <span className="eyebrow">The skills to carry forward</span>
           <h2>What Will My Child Gain?</h2>
-          <p>By participating in Every Boy Thrives, students have opportunities to develop:</p>
+          <p>By participating in Every Boy Thrives, boys have opportunities to develop:</p>
         </div>
         <ul className="gains-grid">
           {studentGains.map((gain) => <li key={gain}>{gain}</li>)}
@@ -210,7 +210,7 @@ function Programs() {
           </div>
           <aside className="audience-callout">
             <span aria-hidden="true">“</span>
-            <p>Students don’t have to be “problem kids” to benefit from mentorship.</p>
+            <p>Boys don’t have to be “problem kids” to benefit from mentorship.</p>
           </aside>
         </div>
       </section>

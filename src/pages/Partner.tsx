@@ -18,7 +18,7 @@ function Partner() {
         <h2>Community Partnerships</h2>
         <p>
           Partners help us expand what's possible for young people &mdash; hosting site
-          visits, offering career exposure, providing meeting space, connecting students
+          visits, offering career exposure, providing meeting space, connecting boys
           with mentors, and opening doors to new experiences.
         </p>
 

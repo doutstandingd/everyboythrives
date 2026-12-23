@@ -7,7 +7,7 @@ import { safetyItems } from '../data/content'
 const SAFETY_DETAILS: Record<string, string> = {
   'Background Screening': 'Every prospective mentor completes background screening before being approved to work with boys.',
   'Mentor Training': 'Mentors are trained on program expectations, communication guidelines, and how to build healthy, supportive relationships with young people.',
-  'Youth Safety Standards': 'Clear youth-safety standards govern how mentors and students interact, in person and online.',
+  'Youth Safety Standards': 'Clear youth-safety standards govern how mentors and boys interact, in person and online.',
   'Ongoing Program Support': 'Our team stays connected with mentors and families throughout the program to provide guidance and address concerns.',
 }
 
