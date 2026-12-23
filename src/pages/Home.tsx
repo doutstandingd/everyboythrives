@@ -92,7 +92,7 @@ function Home() {
               life-skills development, career exposure, and a community committed to helping
               them grow.
             </p>
-            <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
+            <Link to="/families/enroll" className="btn btn-primary">Register a Boy</Link>
           </div>
           <div className="pathway pathway-mentors">
             <span className="eyebrow">For Mentors</span>

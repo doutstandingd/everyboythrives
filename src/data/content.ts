@@ -172,9 +172,9 @@ export interface DonationLevel {
 }
 
 export const donationLevels: DonationLevel[] = [
-  { amount: '$25-$100', impact: 'Plants seeds.' },
-  { amount: '$100-$500', impact: 'Waters Growth.' },
-  { amount: '$500-$1000', impact: 'Strengthens Roots.' },
+  { amount: '$25+', impact: 'Plants seeds.' },
+  { amount: '$100+', impact: 'Waters Growth.' },
+  { amount: '$500+', impact: 'Strengthens Roots.' },
   { amount: '$1000+', impact: 'Thriving Development.' },
 ]
 
