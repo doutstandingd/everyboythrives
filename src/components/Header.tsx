@@ -34,9 +34,10 @@ const NAV_ITEMS: NavItem[] = [
       { to: '/get-involved/partner', label: 'Partner With Us' },
     ],
   },
-  { to: '/donate', label: 'Donate' },
   { to: '/contact', label: 'Contact' },
 ]
+
+const DONATE_ITEM = { to: '/donate', label: 'Donate Now' }
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -139,6 +140,9 @@ function Header() {
                 </NavLink>
               ),
             )}
+            <NavLink to={DONATE_ITEM.to} className="nav-donate-btn">
+              {DONATE_ITEM.label}
+            </NavLink>
           </nav>
         </div>
       </header>

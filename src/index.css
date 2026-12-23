@@ -5,6 +5,7 @@
   --navy-700: #573a22;
   --gold: #d9701f;
   --gold-light: #f0944a;
+  --gold-dark: #b85a12;
   --cream: #f8f3e8;
   --white: #ffffff;
   --text: #2b2118;
@@ -292,6 +293,34 @@ p {
   color: var(--gold-light);
 }
 
+.nav-donate-btn {
+  display: inline-block;
+  margin: 0 8px;
+  padding: 10px 28px;
+  border: 2px solid var(--gold-dark);
+  border-radius: 25px;
+  background: var(--gold-dark);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.nav-donate-btn:hover {
+  background: var(--navy-950);
+  border-color: var(--white);
+  color: var(--white);
+}
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -418,6 +447,10 @@ p {
   .nav-link {
     padding: 14px 24px;
     border-radius: 0;
+  }
+
+  .nav-donate-btn {
+    margin: 8px 24px;
   }
 
   .nav-group-trigger {
