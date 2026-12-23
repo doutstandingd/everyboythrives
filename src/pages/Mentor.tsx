@@ -10,7 +10,7 @@ function Mentor() {
       <PageHero
         eyebrow="Get Involved"
         title="Someone's Future Could Be Different Because You Showed Up."
-        subtitle="You don't have to have all the answers to be a great mentor. You need consistency, encouragement, patience, and a willingness to invest in a young person."
+        subtitle="You don't have to have all the answers to be a great mentor. You need consistency, encouragement, patience, and a willingness to invest in a young boy."
         image={donateHero}
         imageAlt="Every Boy Thrives mentors and students celebrating together"
       />

@@ -199,7 +199,7 @@ function Programs() {
       <section className="section alt-bg audience-section">
         <div className="audience-card">
           <div className="audience-card-copy">
-            <span className="eyebrow">A place for every young person</span>
+            <span className="eyebrow">A place for every young boy</span>
             <h2>Who Is Every Boy Thrives For?</h2>
             <h3>Who Can Participate?</h3>
             <p className="audience-age">Grades 9-12</p>
@@ -241,7 +241,7 @@ function Programs() {
         <span className="eyebrow">Every future is worth investing in</span>
         <h2>Their Legacy Starts Now.</h2>
         <p>
-          Every young person has potential. Sometimes they just need the right people,
+          Every young boy has potential. Sometimes they just need the right people,
           opportunities, and experiences to help them see it.
         </p>
         <h3>Is your student ready to build their legacy?</h3>

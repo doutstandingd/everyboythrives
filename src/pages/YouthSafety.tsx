@@ -17,7 +17,7 @@ function YouthSafety() {
       <PageHero
         eyebrow="For Families"
         title="Their Potential Matters. Their Safety Does Too."
-        subtitle="Every Boy Thrives is committed to providing a safe, supportive environment for every young person we serve."
+        subtitle="Every Boy Thrives is committed to providing a safe, supportive environment for every young boy we serve."
         image={aboutHero}
         imageAlt="A Every Boy Thrives mentor talking one-on-one with a student"
       />

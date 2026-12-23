@@ -52,7 +52,7 @@ function Home() {
       <section className="section section-split">
         <div className="split-content">
           <span className="eyebrow">Why Every Boy Thrives?</span>
-          <h2>Every Young Person Deserves Someone in Their Corner.</h2>
+          <h2>Every Young Boy Deserves Someone in Their Corner.</h2>
           <p>
             Every Boy Thrives connects young boys with positive role models, meaningful
             experiences, and practical tools that help them navigate school, relationships,
@@ -100,7 +100,7 @@ function Home() {
             <p>
               You don't have to have all the answers to be a great mentor. You need
               consistency, encouragement, patience, and a willingness to invest in a young
-              person.
+              boy.
             </p>
             <Link to="/get-involved/mentor" className="btn btn-primary">Become a Mentor</Link>
           </div>
@@ -135,7 +135,7 @@ function Home() {
         <h2>Their Potential Matters. Their Safety Does Too.</h2>
         <p>
           Every Boy Thrives is committed to providing a safe, supportive environment for every
-          young person we serve.
+          young boy we serve.
         </p>
         <p>
           Our mentor onboarding process includes screening, training, program expectations,
@@ -190,7 +190,7 @@ function Home() {
       <section className="section cta-band cta-final">
         <h2>Every Legacy Starts Somewhere.</h2>
         <p>
-          For a young person, it may start with one mentor, one opportunity, or one person
+          For a young boy, it may start with one mentor, one opportunity, or one person
           believing in them.
         </p>
         <div className="hero-actions">
