@@ -23,7 +23,7 @@ function YouthSafety() {
       />
 
       <section className="section section-narrow">
-        <h2>How We Protect Every Student</h2>
+        <h2>How We Protect Every Boy</h2>
         <p>
           Our mentor onboarding process includes screening, training, program expectations,
           communication guidelines, and youth-safety standards before mentors are approved to

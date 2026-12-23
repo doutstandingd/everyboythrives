@@ -190,7 +190,7 @@ export const faqs: FAQ[] = [
   },
   {
     question: 'What happens after I enroll my child?',
-    answer: 'Families complete a short interest and enrollment process. The boys then attend an orientation and are connected with mentors, programs, and experiences that fit their interests and goals.',
+    answer: 'Families complete a short interest and enrollment process. The boys then attend an orientation and are connected with mentors, programs, and experiences fitting their interests and goals.',
   },
   {
     question: 'How are mentors selected?',

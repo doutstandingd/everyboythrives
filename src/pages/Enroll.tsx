@@ -19,7 +19,7 @@ function Enroll() {
         <ol className="numbered-list">
           <li>Send us a short note with your name, your student's name and grade, and the best way to reach you.</li>
           <li>A member of our team will follow up to answer questions and share next steps.</li>
-          <li>Your student attends an orientation and is connected with a mentor and program experiences that fit their interests and goals.</li>
+          <li>Your student attends an orientation and is connected with a mentor and program experiences fitting their interests and goals.</li>
         </ol>
 
         <div className="notice-card">
