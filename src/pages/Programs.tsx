@@ -26,7 +26,7 @@ const coreAreas = [
     icon: '🤝',
     title: 'Community & Experiences',
     description:
-      'Connecting youth with their community through service, cultural experiences, career exposure, recreation, and special opportunities.',
+      'Connecting boys with their community through service, cultural experiences, career exposure, recreation, and special opportunities.',
   },
 ]
 
@@ -125,7 +125,7 @@ function Programs() {
       <section className="section alt-bg roadmap-section">
         <div className="section-header">
           <span className="eyebrow">A year of discovery</span>
-          <h2>Monthly Youth Development Series</h2>
+          <h2>Monthly Boys Development Series</h2>
           <p className="roadmap-intro">Growing One Month at a Time</p>
           <p className="section-subtitle">
             Each month, Every Boy Thrives explores a different topic designed to help young people

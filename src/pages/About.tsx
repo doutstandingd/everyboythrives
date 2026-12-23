@@ -25,7 +25,7 @@ function About() {
 
         <h2>What We Do</h2>
         <p>
-          Our programs are designed to help youth build confidence, strengthen character,
+          Our programs are designed to help boys build confidence, strengthen character,
           develop leadership skills, and prepare for a successful future. Through
           mentorship, educational enrichment, personal development workshops, and service
           opportunities, we equip young boys with the tools they need to thrive
@@ -34,7 +34,7 @@ function About() {
 
         <h2>Our Commitment</h2>
         <p>
-          We are committed to creating a positive and supportive environment where youth can
+          We are committed to creating a positive and supportive environment where boys can
           discover their strengths, pursue their goals, and become leaders in their
           communities. We work alongside parents, volunteers, educators, and community
           partners to inspire the next generation to leave a lasting legacy of excellence,

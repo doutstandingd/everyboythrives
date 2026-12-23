@@ -69,9 +69,9 @@ export interface Step {
 
 export const experienceSteps: Step[] = [
   { title: 'Join', description: 'Students and families complete a short interest and enrollment process.' },
-  { title: 'Connect', description: 'Youth participate in orientation and are connected with mentors, programs, and experiences that fit their interests and goals.' },
+  { title: 'Connect', description: 'The boys participate in orientation and are connected with mentors, programs, and experiences fitting their interests and goals.' },
   { title: 'Grow', description: 'Mentors provide encouragement, guidance, accountability, and exposure to new opportunities.' },
-  { title: 'Build Legacy', description: 'Youth develop the confidence, skills, and relationships needed to move toward their future.' },
+  { title: 'Build Legacy', description: 'The boys develop the confidence, skills, and relationships needed to move toward their future.' },
 ]
 
 export const activities: string[] = [
@@ -101,7 +101,7 @@ export interface ImpactStat {
 }
 
 export const impactStats: ImpactStat[] = [
-  { label: 'Youth enrolled', value: 'TBA' },
+  { label: 'Boys enrolled', value: 'TBA' },
   { label: 'Mentors recruited', value: 'TBA' },
   { label: 'Community partners', value: 'TBA' },
 ]
@@ -190,7 +190,7 @@ export const faqs: FAQ[] = [
   },
   {
     question: 'What happens after I enroll my child?',
-    answer: 'Families complete a short interest and enrollment process. Youth then attend an orientation and are connected with mentors, programs, and experiences that fit their interests and goals.',
+    answer: 'Families complete a short interest and enrollment process. The boys then attend an orientation and are connected with mentors, programs, and experiences that fit their interests and goals.',
   },
   {
     question: 'How are mentors selected?',

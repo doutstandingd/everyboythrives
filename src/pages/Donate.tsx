@@ -8,7 +8,7 @@ function Donate() {
       <PageHero
         eyebrow="Support Our Mission"
         title="Invest in the Next Generation"
-        subtitle="Your donation directly supports programs that empower youth to grow academically, socially, and personally."
+        subtitle="Your donation directly supports programs that empower boys to grow academically, socially, and personally."
         image={donateHero}
         imageAlt="Every Boy Thrives students and mentors celebrating together"
       />
@@ -35,13 +35,13 @@ function Donate() {
         <h2>Why Your Support Matters</h2>
         <p>Every contribution helps us:</p>
         <ul className="bullet-list">
-          <li>Provide mentorship opportunities for youth</li>
+          <li>Provide mentorship opportunities for boys</li>
           <li>Offer leadership and life skills workshops</li>
           <li>Develop educational and enrichment programs</li>
           <li>Support community service and civic engagement activities</li>
           <li>Purchase program materials and resources</li>
           <li>Create safe, positive environments for learning and growth</li>
-          <li>Expand our reach to serve more youth and families</li>
+          <li>Expand our reach to serve more boys and families</li>
         </ul>
         <p>No gift is too small. Every donation helps us make a lasting difference.</p>
       </section>
@@ -65,7 +65,7 @@ function Donate() {
       <section className="section cta-band">
         <h2>Thank You</h2>
         <p>
-          Thank you for believing in our mission and investing in the future of our youth.
+          Thank you for believing in our mission and investing in the future of our boys.
           Your generosity helps us continue building leaders, inspiring excellence, and
           creating a lasting legacy in our communities.
         </p>

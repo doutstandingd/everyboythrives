@@ -55,10 +55,10 @@ function Home() {
           <h2>Every Young Boy Deserves Someone in Their Corner.</h2>
           <p>
             Every Boy Thrives connects young boys with positive role models, meaningful
-            experiences, and practical tools that help them navigate school, relationships,
+            experiences, and practical tools helping them navigate school, relationships,
             career decisions, and life.
           </p>
-          <p>Our goal isn't simply to tell youth what success looks like.</p>
+          <p>Our goal is not simply to tell the boys what success looks like.</p>
           <p className="brand-line">We help them discover what success can look like for them.</p>
         </div>
         <div className="split-image">
