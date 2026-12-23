@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
-import welcome from '../assets/stock/welcome.jpg'
+import enroll from '../assets/stock/enroll.png'
 import { ENROLL_FORM_URL, CONTACT_EMAIL, REGISTRATION_FEE_NOTE } from '../data/content'
 
 function Enroll() {
@@ -10,7 +10,7 @@ function Enroll() {
         eyebrow="For Families"
         title="Register a Student"
         subtitle="Every Boy Thrives serves young boys in grades 9–12. Enrollment starts with a short conversation."
-        image={welcome}
+        image={enroll}
         imageAlt="Every Boy Thrives students arriving at a program event"
       />
 

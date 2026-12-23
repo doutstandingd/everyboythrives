@@ -1,6 +1,6 @@
 import programsHero from '../assets/stock/programs-hero.jpg'
-import welcome from '../assets/stock/welcome.jpg'
-import campus from '../assets/stock/campus.jpg'
+import collab from '../assets/stock/collab.png'
+import campus from '../assets/stock/campus.png'
 import { CONTACT_EMAIL, ENROLL_FORM_URL, MENTOR_FORM_URL } from '../data/content'
 
 const coreAreas = [
@@ -164,7 +164,7 @@ function Programs() {
 
       <section className="section alt-bg mentorship-section">
         <div className="mentorship-photo-grid" aria-label="Every Boy Thrives youth experiences">
-          <img className="mentorship-photo-main" src={welcome} alt="Students smiling together outside their learning space" />
+          <img className="mentorship-photo-main" src={collab} alt="Students smiling together outside their learning space" />
           <img className="mentorship-photo-detail" src={campus} alt="Students exploring a new community and learning environment" />
           <span className="photo-accent" aria-hidden="true">The power of showing up</span>
         </div>

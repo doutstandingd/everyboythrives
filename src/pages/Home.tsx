@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
-import welcome from '../assets/stock/welcome.jpg'
+import welcome from '../assets/stock/welcome.png'
 import {
   MOTTO,
   pillars,
