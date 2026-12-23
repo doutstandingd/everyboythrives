@@ -94,7 +94,7 @@ function Programs() {
               Register Your Boy
             </a>
             <a className="btn btn-outline-light" href={MENTOR_FORM_URL} target="_blank" rel="noopener noreferrer">
-              Become a Mentor
+              Become a Trailblazer (Mentor)
             </a>
           </div>
         </div>
@@ -250,7 +250,7 @@ function Programs() {
             Register Your Boy
           </a>
           <a className="btn btn-outline-light" href={MENTOR_FORM_URL} target="_blank" rel="noopener noreferrer">
-            Become a Mentor
+            Become a Trailblazer (Mentor)
           </a>
           <a className="btn btn-outline-light" href={`mailto:${CONTACT_EMAIL}?subject=Partner%20with%20Us`}>
             Partner With Us

@@ -799,6 +799,11 @@ p {
   font-size: 1.05rem;
 }
 
+.hero-emphasis {
+  color: var(--gold);
+  font-weight: 800;
+}
+
 .page-hero-image img {
   border-radius: 8px;
   box-shadow: var(--shadow);

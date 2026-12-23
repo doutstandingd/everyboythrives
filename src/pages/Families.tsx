@@ -4,7 +4,7 @@ import campus from '../assets/stock/campus.jpg'
 import { experienceSteps } from '../data/content'
 
 const FAMILY_LINKS = [
-  { to: '/families/enroll', title: 'Register a Boy', description: 'Start the short interest and enrollment process.' },
+  { to: '/families/enroll', title: 'Register a Legend (Mentee)', description: 'Start the short interest and enrollment process.' },
   { to: '/families/parent-information', title: 'Parent Information', description: 'What to expect and how we partner with families.' },
   { to: '/families/faqs', title: 'FAQs', description: 'Answers to the questions parents ask most.' },
   { to: '/families/youth-safety', title: 'Youth Safety', description: 'How we screen, train, and support every mentor.' },

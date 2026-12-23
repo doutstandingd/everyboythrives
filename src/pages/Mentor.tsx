@@ -10,21 +10,22 @@ function Mentor() {
       <PageHero
         eyebrow="Get Involved"
         title="Someone's Future Could Be Different Because You Showed Up."
-        subtitle="You don't have to have all the answers to be a great mentor. You need consistency, encouragement, patience, and a willingness to invest in a young boy."
+        subtitle={<>You don't have to have all the answers to be a great Trailblazer. You need consistency, encouragement, patience, and a willingness to invest in a young boy.
+                  In short, you become the ultimate <strong className="hero-emphasis">Trailblazer</strong>.</>}
         image={donateHero}
-        imageAlt="Every Boy Thrives mentors and students celebrating together"
+        imageAlt="Every Boy Thrives Trailblazers and students celebrating together"
       />
 
       <section className="section section-narrow">
-        <h2>What Mentors Do</h2>
+        <h2>What Trailblazers Do</h2>
         <p>
-          Mentors provide encouragement, guidance, accountability, and exposure to new
+          Trailblazers provide encouragement, guidance, accountability, and exposure to new
           opportunities. You'll help a young boy in grades 9&ndash;12 build the
           confidence, skills, and relationships they need to move toward their future.
         </p>
 
-        <h2>Becoming a Mentor</h2>
-        <p>Every mentor completes our onboarding process before being approved to serve:</p>
+        <h2>Becoming a Trailblazer</h2>
+        <p>Every Trailblazer completes our onboarding process before being approved to serve:</p>
         <ul className="safety-grid">
           {safetyItems.map((item) => (
             <li className="safety-item" key={item.title}>
@@ -43,12 +44,12 @@ function Mentor() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Become a Mentor
+            Become a Trailblazer
           </a>
         </div>
 
         <p className="section-note">
-          Not ready to mentor yet? There are <Link to="/get-involved">other ways to help</Link>.
+          Not ready to be a Trailblazer yet? There are <Link to="/get-involved">other ways to help</Link>.
         </p>
       </section>
     </>

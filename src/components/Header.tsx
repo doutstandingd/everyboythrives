@@ -19,7 +19,7 @@ const NAV_ITEMS: NavItem[] = [
     to: '/families',
     label: 'For Families',
     children: [
-      { to: '/families/enroll', label: 'Register a Boy' },
+      { to: '/families/enroll', label: 'Register a Legend (Mentee)' },
       { to: '/families/parent-information', label: 'Parent Information' },
       { to: '/families/faqs', label: 'FAQs' },
       { to: '/families/youth-safety', label: 'Youth Safety' },
@@ -29,7 +29,7 @@ const NAV_ITEMS: NavItem[] = [
     to: '/get-involved',
     label: 'Get Involved',
     children: [
-      { to: '/get-involved/mentor', label: 'Become a Mentor' },
+      { to: '/get-involved/mentor', label: 'Become a Trailblazer (Mentor)' },
       { to: '/get-involved/volunteer', label: 'Volunteer' },
       { to: '/get-involved/partner', label: 'Partner With Us' },
     ],

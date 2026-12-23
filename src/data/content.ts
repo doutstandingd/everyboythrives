@@ -29,8 +29,8 @@ export const REGISTRATION_FEE_NOTE =
 export const mailto = (subject: string) =>
   `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`
 
-export const ENROLL_MAILTO = mailto('Register a Boy - Every Boy Thrives')
-export const MENTOR_MAILTO = mailto('Become a Mentor - Every Boy Thrives')
+export const ENROLL_MAILTO = mailto('Register a Legend (Mentee) - Every Boy Thrives')
+export const MENTOR_MAILTO = mailto('Become a Trailblazer (Mentor) - Every Boy Thrives')
 export const VOLUNTEER_MAILTO = mailto('Volunteer - Every Boy Thrives')
 export const PARTNER_MAILTO = mailto('Community Partnership - Every Boy Thrives')
 export const SPONSOR_MAILTO = mailto('Sponsor an Experience - Every Boy Thrives')
@@ -90,7 +90,7 @@ export interface SafetyItem {
 
 export const safetyItems: SafetyItem[] = [
   { title: 'Background Screening', icon: 'shield' },
-  { title: 'Mentor Training', icon: 'training' },
+  { title: 'Trailblazer Training', icon: 'training' },
   { title: 'Youth Safety Standards', icon: 'standards' },
   { title: 'Ongoing Program Support', icon: 'support' },
 ]
@@ -101,8 +101,8 @@ export interface ImpactStat {
 }
 
 export const impactStats: ImpactStat[] = [
-  { label: 'Boys enrolled', value: 'TBA' },
-  { label: 'Mentors recruited', value: 'TBA' },
+  { label: 'Legends enrolled', value: 'TBA' },
+  { label: 'Trailblazers recruited', value: 'TBA' },
   { label: 'Community partners', value: 'TBA' },
 ]
 
@@ -112,7 +112,7 @@ export interface WayToHelp {
 }
 
 export const waysToHelp: WayToHelp[] = [
-  { title: 'Become a Mentor', to: '/get-involved/mentor' },
+  { title: 'Become a Trailblazer (Mentor)', to: '/get-involved/mentor' },
   { title: 'Volunteer', to: '/get-involved/volunteer' },
   { title: 'Become a Community Partner', to: '/get-involved/partner' },
   { title: 'Sponsor an Experience', to: '/get-involved/partner' },

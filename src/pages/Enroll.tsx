@@ -8,8 +8,9 @@ function Enroll() {
     <>
       <PageHero
         eyebrow="For Families"
-        title="Register a Boy"
-        subtitle="Every Boy Thrives serves young boys in grades 9–12. Enrollment starts with a short conversation."
+        title={<>Register a Boy (<span className="hero-emphasis">Legend</span>)</>}
+        subtitle={<>Every Boy Thrives serves young boys in grades 9–12. Enrollment starts with a short conversation.
+                  We call them <strong className="hero-emphasis">Legends</strong> since greatness in already in their future.</>}
         image={enroll}
         imageAlt="Every Boy Thrives students arriving at a program event"
       />
@@ -17,15 +18,15 @@ function Enroll() {
       <section className="section section-narrow">
         <h2>How to Get Started</h2>
         <ol className="numbered-list">
-          <li>Send us a short note with your name, your student's name and grade, and the best way to reach you.</li>
+          <li>Send us a short note with your name, your legend's name and grade, and the best way to reach you.</li>
           <li>A member of our team will follow up to answer questions and share next steps.</li>
-          <li>Your student attends an orientation and is connected with a mentor and program experiences fitting their interests and goals.</li>
+          <li>Your legend attends an orientation and is connected with a mentor and program experiences fitting their interests and goals.</li>
         </ol>
 
         <div className="notice-card">
           <h2>Ready to Enroll?</h2>
           <p>
-            Complete our Youth Registration / Parent Consent form to get started.
+            Complete our Legend Registration / Parent Consent form to get started.
           </p>
           <a
             href={ENROLL_FORM_URL}

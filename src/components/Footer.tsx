@@ -22,14 +22,14 @@ function Footer() {
           </nav>
           <nav className="footer-nav">
             <span className="footer-heading">For Families</span>
-            <Link to="/families/enroll">Register a Boy</Link>
+            <Link to="/families/enroll">Register a Legend (Mentee)</Link>
             <Link to="/families/parent-information">Parent Information</Link>
             <Link to="/families/faqs">FAQs</Link>
             <Link to="/families/youth-safety">Youth Safety</Link>
           </nav>
           <nav className="footer-nav">
             <span className="footer-heading">Get Involved</span>
-            <Link to="/get-involved/mentor">Become a Mentor</Link>
+            <Link to="/get-involved/mentor">Become a Trailblazer (Mentor)</Link>
             <Link to="/get-involved/volunteer">Volunteer</Link>
             <Link to="/get-involved/partner">Partner With Us</Link>
           </nav>

@@ -4,7 +4,7 @@ import involvedHero from '../assets/stock/involved-hero.jpg'
 import { waysToHelp } from '../data/content'
 
 const INVOLVEMENT_LINKS = [
-  { to: '/get-involved/mentor', title: 'Become a Mentor', description: "Someone's future could be different because you showed up." },
+  { to: '/get-involved/mentor', title: 'Become a Trailblazer (Mentor)', description: "Someone's future could be different because you showed up." },
   { to: '/get-involved/volunteer', title: 'Volunteer', description: 'Share your time and talents at events, workshops, and experiences.' },
   { to: '/get-involved/partner', title: 'Partner With Us', description: 'Businesses, churches, schools, and organizations all have a place here.' },
 ]
